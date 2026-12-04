@@ -17,7 +17,6 @@ Allow: /
 Sitemap: https://karugurutechacademy.onrender.com/sitemap.xml
 """
         return Response(content, mimetype="text/plain")
-    )
 
     @app.route('/sitemap.xml')
     def sitemap():
