@@ -11,9 +11,12 @@ def create_app():
 
     @app.route('/robots.txt')
     def robots_txt():
-        return Response(
-        "User-agent: *\nDisallow:",
-        mimetype="text/plain"
+        content = """User-agent: *
+Allow: /
+
+Sitemap: https://karugurutechacademy.onrender.com/sitemap.xml
+"""
+        return Response(content, mimetype="text/plain")
     )
 
     @app.route('/sitemap.xml')
